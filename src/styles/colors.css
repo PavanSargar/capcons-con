@@ -1,0 +1,228 @@
+@theme inline {
+  /* Brand Colors */
+  --color-primary-plum: #8e2784;
+  --color-primary-blue-gem: #39089d;
+  --color-secondary-lime: #c6f806;
+  --color-secondary-orange: #ff9c00;
+  --color-secondary-purple: #4a1e70;
+  --color-tertiary-blue: #9ed8f1;
+  --color-tertiary-orange: #ffb006;
+  --color-tertiary-yellow: #f2e872;
+
+
+  /* Semantic Colors */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-background-secondary: var(--background-secondary);
+  --color-background-tertiary: var(--background-tertiary);
+  --color-background-quaternary: var(--background-quaternary);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-disabled: var(--text-disabled);
+
+  /* Interactive Colors */
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-hover: var(--primary-hover);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  /* State Colors */
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-error: var(--error);
+  --color-error-foreground: var(--error-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+
+  /* UI Elements */
+  --color-border: var(--border);
+  --color-border-secondary: var(--border-secondary);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  /* Interactive States */
+  --color-button: var(--button);
+  --color-button-foreground: var(--button-foreground);
+  --color-button-hover: var(--button-hover);
+  --color-button-hover-foreground: var(--button-hover-foreground);
+  --color-link: var(--link);
+  --color-link-hover: var(--link-hover);
+
+  /* Dark Theme Colors */
+  --color-dark-bg-1: var(--dark-bg-1);
+  --color-dark-bg-2: var(--dark-bg-2);
+  --color-dark-bg-3: var(--dark-bg-3);
+  --color-dark-bg-4: var(--dark-bg-4);
+  --color-dark-disable: var(--dark-disable);
+  --color-dark-text-1: var(--dark-text-1);
+  --color-dark-text-2: var(--dark-text-2);
+
+  /* Light Theme Colors */
+  --color-light-bg-1: var(--light-bg-1);
+  --color-light-bg-2: var(--light-bg-2);
+  --color-light-disable: var(--light-disable);
+  --color-light-text-1: var(--light-text-1);
+  --color-light-text-2: var(--light-text-2);
+
+  /* Common */
+  --color-white: #ffffff;
+  --color-transparent: transparent;
+  --color-button: var(--button-color);
+  --color-hover: var(--hover-color);
+  --color-capcons-hover: var(--capcons-hover);
+  --color-link: var(--link-color);
+
+  /* Border Radius */
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+}
+
+:root {
+  --radius: 0.625rem;
+
+  /* Dark Theme Colors */
+  --dark-bg-1: #2c2340;
+  --dark-bg-2: #4e3060;
+  --dark-bg-3: #1a1115;
+  --dark-bg-4: #252227;
+  --dark-disable: #6e6e6e;
+  --dark-text-1: #f9f9f9;
+  --dark-text-2: #dfdfdf;
+
+  /* Light Theme Colors */
+  --light-bg-1: #f8f8f8;
+  --light-bg-2: #f0f0f0;
+  --light-disable: #f0f0f0;
+  --light-text-1: #2e134d;
+  --light-text-2: #a5a5a5;
+
+  /* Common Colors */
+  --button-color: #6e40a3;
+  --hover-color: #796194;
+  --capcons-hover: #a43499;
+  --link-color: #6e40a3;
+
+  /* Light Theme - Backgrounds */
+  --background: #fbfbfb;
+  --background-secondary: #f9f9f9;
+  --background-tertiary: #ffffff;
+  --background-quaternary: #f0f0f0;
+  --background-quinary: #fff;
+
+  /* Light Theme - Text */
+  --light-text-1: #2e134d;
+  --light-text-2: #a5a5a5;
+  --text-primary: #2e134d;
+  --text-secondary: #a5a5a5;
+  --text-disabled: #f0f0f0;
+  --foreground: #2e134d;
+
+  /* Light Theme - Interactive */
+  --primary: #8e2784;
+  --primary-foreground: #ffffff;
+  --primary-hover: #39089d;
+  --secondary: #f9f9f9;
+  --secondary-foreground: #2e134d;
+  --accent: #c6f806;
+  --accent-foreground: #2e134d;
+
+  /* Light Theme - State Colors */
+  --success: #c6f806;
+  --success-foreground: #2e134d;
+  --warning: #ff9c00;
+  --warning-foreground: #ffffff;
+  --error: #da0c0c;
+  --error-foreground: #ffffff;
+  --info: #9ed8f1;
+  --info-foreground: #2e134d;
+
+  /* Light Theme - UI Elements */
+  --border: #f0f0f0;
+  --border-secondary: #a5a5a5;
+  --input: #f9f9f9;
+  --ring: #c6f806;
+  --card: #ffffff;
+  --card-foreground: #2e134d;
+  --popover: #ffffff;
+  --popover-foreground: #2e134d;
+  --muted: #f9f9f9;
+  --muted-foreground: #a5a5a5;
+
+  /* Light Theme - Interactive States */
+  --button: #6e40a3;
+  --button-foreground: #ffffff;
+  --button-hover: #796194;
+  --button-hover-foreground: #ffffff;
+  --link: #6e40a3;
+  --link-hover: #a43499;
+  --color-white-50: rgba(255, 255, 255, 0.5);
+}
+
+.dark {
+  /* Dark Theme - Backgrounds */
+  --background: #1a1115;
+  --background-secondary: #252227;
+  --background-tertiary: #2c2340;
+  --background-quaternary: #4e3060;
+  --background-quinary: #252327;
+
+  /* Dark Theme - Text */
+  --text-primary: #f9f9f9;
+  --text-secondary: #dfdfdf;
+  --text-disabled: #6e6e6e;
+  --foreground: #f9f9f9;
+
+  /* Dark Theme - Interactive */
+  --primary: #8e2784;
+  --primary-foreground: #ffffff;
+  --primary-hover: #39089d;
+  --secondary: #2c2340;
+  --secondary-foreground: #f9f9f9;
+  --accent: #c6f806;
+  --accent-foreground: #1a1115;
+
+  /* Dark Theme - State Colors */
+  --success: #c6f806;
+  --success-foreground: #1a1115;
+  --warning: #ff9c00;
+  --warning-foreground: #1a1115;
+  --error: #da0c0c;
+  --error-foreground: #ffffff;
+  --info: #9ed8f1;
+  --info-foreground: #1a1115;
+
+  /* Dark Theme - UI Elements */
+  --border: #4e3060;
+  --border-secondary: #6e6e6e;
+  --input: #2c2340;
+  --ring: #c6f806;
+  --card: #2c2340;
+  --card-foreground: #f9f9f9;
+  --popover: #2c2340;
+  --popover-foreground: #f9f9f9;
+  --muted: #252227;
+  --muted-foreground: #dfdfdf;
+
+  /* Dark Theme - Interactive States */
+  --button: #6e40a3;
+  --button-foreground: #ffffff;
+  --button-hover: #796194;
+  --button-hover-foreground: #ffffff;
+  --link: #6e40a3;
+  --link-hover: #a43499;
+}
+
